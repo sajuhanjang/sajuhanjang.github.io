@@ -34,3 +34,9 @@ section p{margin:0 0 10px}section p:last-child{margin-bottom:0}
 .conv input[type=radio],.conv input[type=checkbox]{width:22px;height:22px;accent-color:var(--accent)}#leapRow{display:flex;align-items:center;gap:6px;margin-bottom:10px}#leapRow[hidden]{display:none}
 #out{display:block;margin-top:14px}#out b{display:block;font-size:24px;font-family:"Gowun Batang",serif;color:var(--accent)}#out span{color:var(--sub)}#out .err{font-size:18px;font-family:inherit}
 footer{max-width:720px;margin:0 auto;padding:20px 16px 40px;font-size:15px;color:var(--sub);border-top:1px solid var(--line)}footer a{color:var(--sub)}
+.months.mini{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:6px}.months.mini li{margin:0}
+.nai td{padding:8px 6px}.nai td a{display:inline;padding:0;color:var(--accent)}
+.pager{display:flex;justify-content:space-between;font-size:18px;font-weight:700}
+.btn.ghost{background:transparent;color:var(--accent);border:2px solid var(--accent);margin-top:8px}
+.conv .leap{display:flex;align-items:center;gap:6px;margin-bottom:10px}.conv .leap[hidden]{display:none}
+.by{list-style:none;padding:0;margin:0 0 10px;font-size:16px}.by li{padding:4px 0;border-top:1px dashed var(--line)}.by b{color:var(--accent);margin-right:6px}
