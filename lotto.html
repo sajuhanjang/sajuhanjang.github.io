@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이번 주 로또 번호 추천 - 내 사주에 맞는 번호 무료 | 사주한장</title>
+<meta name="description" content="생년월일을 넣으면 이번 주 회차 로또 번호 5줄을 사주로 골라 드려요. 사주에 부족한 오행의 숫자를 많이 넣어요. 재미로 보는 번호예요.">
+<link rel="canonical" href="https://sajuhanjang.github.io/lotto.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="사주한장">
+<meta property="og:title" content="이번 주 로또 번호 추천 - 내 사주에 맞는 번호 무료 | 사주한장"><meta property="og:description" content="생년월일을 넣으면 이번 주 회차 로또 번호 5줄을 사주로 골라 드려요. 사주에 부족한 오행의 숫자를 많이 넣어요. 재미로 보는 번호예요.">
+<meta property="og:url" content="https://sajuhanjang.github.io/lotto.html"><meta property="og:image" content="https://sajuhanjang.github.io/assets/og-home.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=Noto+Sans+KR:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"사주한장","item":"https://sajuhanjang.github.io/"},{"@type":"ListItem","position":2,"name":"사주 로또 번호","item":"https://sajuhanjang.github.io/lotto.html"}]}</script>
+</head><body>
+<header class="top"><a class="brand" href="/">사주한장</a><a class="get" href="https://play.google.com/store/apps/details?id=kr.sajuapp&referrer=utm_source%3Dweb%26utm_medium%3Dheader">앱 받기</a></header>
+<main>
+<nav class="crumbs" aria-label="현재 위치"><a href="/">사주한장</a> <span aria-hidden="true">›</span> <span>사주 로또 번호</span></nav>
+<h1>이번 주 사주 로또 번호</h1>
+<p class="lead"><b id="round">이번 주 회차</b><br>생년월일을 넣으면 내 사주에 맞춘 로또 번호 5줄이 바로 나와요. 넣은 날짜는 이 화면에서만 계산하고 어디에도 보내지 않아요.</p>
+<form id="lt" class="conv"><fieldset><legend>양력·음력</legend>
+<label><input type="radio" name="cal" value="solar" checked> 양력</label>
+<label><input type="radio" name="cal" value="lunar"> 음력</label></fieldset>
+<div class="row"><label>년 <input name="y" type="number" inputmode="numeric" min="1901" max="2099" placeholder="1975" required></label>
+<label>월 <input name="m" type="number" inputmode="numeric" min="1" max="12" required></label>
+<label>일 <input name="d" type="number" inputmode="numeric" min="1" max="31" required></label></div>
+<label class="leap" hidden><input name="leap" type="checkbox"> 윤달</label>
+<button class="btn" type="submit">내 번호 보기</button></form>
+<output id="out" aria-live="polite"></output>
+<noscript><p>이 계산기는 자바스크립트가 켜져 있어야 써요.</p></noscript>
+<script src="/assets/lotto.js" defer></script>
+<section><h2>사주로 어떻게 번호를 고르나요?</h2><p>숫자마다 오행이 있다고 봐요. 하도(河圖)에 따라 끝자리 1·6은 물(水), 2·7은 불(火), 3·8은 나무(木), 4·9는 쇠(金), 5·0은 흙(土)이에요.</p><p>내 사주에서 가장 모자란 기운의 숫자를 세 배, 그 기운을 돕는 숫자를 두 배로 많이 넣고, 이미 넘치는 기운의 숫자는 조금 덜 넣어 골라요. 같은 사람이면 같은 회차에는 늘 같은 번호가 나와요.</p><p>로또는 무작위 추첨이라 어떤 번호든 당첨 확률은 똑같아요. 재미로만 보시고, 형편에 맞게 즐겨 주세요.</p></section>
+<aside class="cta"><p>사주한장 앱에서는 번호를 저장해 두면 토요일 밤 추첨 뒤 당첨 결과를 알아서 확인해 드려요.</p><a class="btn" href="https://play.google.com/store/apps/details?id=kr.sajuapp&referrer=utm_source%3Dweb%26utm_medium%3Dlotto">사주한장 앱 무료로 받기</a><small>안드로이드 · Google Play</small></aside>
+</main>
+<footer><p><a href="/today/">오늘의 띠별 운세</a> · <a href="/2027/">2027 신년운세</a> · <a href="/tojeong.html">토정비결</a> · <a href="/2027/nai.html">띠 나이표</a> · <a href="/dream/">꿈해몽 사전</a> · <a href="/gunghap/">띠 궁합</a> · <a href="/son-day/2027.html">손없는날</a> · <a href="/lunar.html">음력 변환</a> · <a href="/lotto.html">사주 로또 번호</a></p>
+<p>운세 풀이는 재미와 참고용이에요. 중요한 결정은 스스로 충분히 판단해 주세요.</p>
+<p><a href="/privacy.html">개인정보처리방침</a> · 문의 slakeknowledge@gmail.com</p></footer>
+</body></html>
